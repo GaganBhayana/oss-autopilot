@@ -15,3 +15,4 @@ One product in active build at a time, plus the shared engine; the others do fou
 ## Status
 
 - 2026-11-22: repos created, plans and backlogs written, autopilot scheduled.
+- 2026-11-29 (W48): 21 PRs merged. forge-core M1 is 8/13, proof M0 is 8/11, and each rotation repo is 2 tasks in. No releases yet; proof M0 is expected to finish next week.
